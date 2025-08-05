@@ -16,7 +16,7 @@ dependencies = [
     "dill",
     "gymnasium",
     "ipywidgets",
-    "numpy<2",
+    "numpy==1.23.5",
     "opencv-python",
     "pygame",
     "scipy",
@@ -32,7 +32,7 @@ harl = [
     "lz4",
     "tensorflow[and-cuda]==2.19.0",
     "wandb",
-    "gym",
+    "gymnasium",
 ]
 
 [project.scripts]
