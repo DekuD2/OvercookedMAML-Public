@@ -28,7 +28,8 @@ dependencies = [
 harl = [
     "ipykernel",
     # "ray[rllib,tune]==2.2",
-    "ray[rllib,tune]==2.22",
+    # "ray[rllib,tune]==2.22",
+    "ray[rllib,tune]==2.8",
     "dm-tree",
     "lz4",
     "tensorflow[and-cuda]==2.19.0",
