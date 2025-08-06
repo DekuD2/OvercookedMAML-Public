@@ -1,4 +1,8 @@
 #!/bin/sh
+
+echo "production"
+export BUILD_ENV=production
+
 if [[ $1 = prod* ]];
 then
     echo "production"
@@ -14,5 +18,5 @@ else
     # docker-compose build --no-cache
 
     # Force re-build of all images but allow use of build cache if possible
-    docker-compose up --build
+    docker-compose up --build  # ONLY --BUILD WAS THERE ORIGINALLY
 fi
